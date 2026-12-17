@@ -8,7 +8,8 @@
 Summary:    Xorg X11 libinput input driver
 Name:       xorg-x11-drv-libinput
 Version:    1.5.0
-Release:    900%{?gitdate:.%{gitdate}git%{gitversion}}%{?dist}
+Release:    900%{?dist}
+# Release:    900%{?gitdate:.%{gitdate}git%{gitversion}}%{?dist}
 URL:        http://www.x.org
 # SPDX
 License:    MIT
