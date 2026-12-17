@@ -9,7 +9,7 @@
 
 Name:           xorg-x11-server
 Version:        26.1.0
-Release:        900%{?dist}
+Release:        901%{?dist}
 Summary:        X.Org X11 X server
 License:        MIT AND BSD-3-Clause AND ISC
 URL:            https://www.x.org
@@ -84,6 +84,7 @@ Summary:        Xorg X server
 Requires:       %{name}-common = %{version}-%{release}
 Requires:       mesa-dri-drivers
 Requires:       xorg-x11-drv-libinput
+Provides:       Xorg = %{version}-%{release}
 Provides:       xserver-abi(ansic-%{abi_ansic}) = %{abi_ansic}
 Provides:       xserver-abi(videodrv-%{abi_videodrv}) = %{abi_videodrv}
 Provides:       xserver-abi(xinput-%{abi_xinput}) = %{abi_xinput}
