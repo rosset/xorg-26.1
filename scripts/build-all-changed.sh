@@ -63,7 +63,7 @@ should_build_pkg() {
 
   local latest_state latest_ver
   latest_state="$(echo "$pkg_json" | jq -r --arg p "$pkg" '.[] | select(.name == $p) | .latest_build.state // "none"')"
-  latest_ver="$(echo "$pkg_json" | jq -r --arg p "$pkg" '.[] | select(.name == $p) | .latest_build.pkg_version // "none"')"
+  latest_ver="$(echo "$pkg_json" | jq -r --arg p "$pkg" '.[] | select(.name == $p) | .latest_build.source_package.version // "none"')"
 
   if [[ "$latest_state" == "none" || -z "$latest_state" ]]; then
     echo "[BUILD] ${pkg}: no previous build found in Copr (local: ${local_vr})" >&2
