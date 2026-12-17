@@ -2,13 +2,14 @@
 
 Name:           xorg-x11-proto-devel
 Version:        2026.1
-Release:        1%{?dist}
+Release:        900%{?dist}
 Summary:        X.Org X11 Protocol headers
 License:        MIT AND BSD-3-Clause AND X11
 URL:            https://gitlab.freedesktop.org/xorg/proto/xorgproto
 Source0:        https://www.x.org/pub/individual/proto/%{pkgname}-%{version}.tar.xz
 BuildArch:      noarch
 
+BuildRequires:  gcc
 BuildRequires:  meson
 BuildRequires:  ninja-build
 
@@ -34,7 +35,7 @@ required by X.Org Server 26.1.0.
 %{_datadir}/doc/xorgproto/
 
 %changelog
-* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 2026.1-1
+* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 2026.1-900
 - Update to 2026.1
 
 * Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 2025.1-1

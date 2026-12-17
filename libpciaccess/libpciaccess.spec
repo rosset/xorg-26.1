@@ -1,6 +1,6 @@
 Name:           libpciaccess
 Version:        0.19.1
-Release:        1%{?dist}
+Release:        900%{?dist}
 Summary:        Standard PCI access library
 License:        MIT
 URL:            https://gitlab.freedesktop.org/xorg/lib/libpciaccess
@@ -44,6 +44,6 @@ Headers and pkg-config files required to compile against libpciaccess.
 %{_libdir}/pkgconfig/pciaccess.pc
 
 %changelog
-* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 0.19.1-1
+* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 0.19.1-900
 - Update to 0.19.1 (Meson build) for Xorg 26.1.0 Copr stack
 

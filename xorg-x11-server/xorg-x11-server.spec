@@ -9,7 +9,7 @@
 
 Name:           xorg-x11-server
 Version:        26.1.0
-Release:        1%{?dist}
+Release:        900%{?dist}
 Summary:        X.Org X11 X server
 License:        MIT AND BSD-3-Clause AND ISC
 URL:            https://www.x.org
@@ -34,6 +34,7 @@ BuildRequires:  libepoxy-devel
 
 # Core X11 Libraries
 BuildRequires:  libX11-devel
+BuildRequires:  xorg-x11-xtrans-devel
 BuildRequires:  libXau-devel
 BuildRequires:  libXdmcp-devel
 BuildRequires:  libXext-devel
@@ -184,6 +185,7 @@ mkdir -p %{buildroot}%{_datadir}/X11/xorg.conf.d
 %files Xephyr
 %{_bindir}/Xephyr
 %{_mandir}/man1/Xephyr.1*
+%{_mandir}/man1/Xkdrive.1*
 
 %files Xvfb
 %{_bindir}/Xvfb
@@ -195,6 +197,6 @@ mkdir -p %{buildroot}%{_datadir}/X11/xorg.conf.d
 %{_datadir}/aclocal/xorg-server.m4
 
 %changelog
-* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 26.1.0-1
+* Thu Dec 17 2026 Filipe Rosset <rosset.filipe@gmail.com> - 26.1.0-900
 - Initial Copr build of X.Org Server 26.1.0 (pure Meson)
 
