@@ -1,0 +1,5 @@
+srpms/
+*.tar.xz
+*.tar.gz
+*.tar.bz2
+*.src.rpm
